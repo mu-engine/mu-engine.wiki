@@ -1,3 +1,5 @@
+## Table of Contents
+
 1. **Core**
   * Runtime - Maintain state and act as a multiplexer for events
   * IO - Implement a Monad for impure procedures
