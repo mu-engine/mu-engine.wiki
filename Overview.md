@@ -20,6 +20,10 @@
 ## Introduction
 
 This document seeks to highlight the features of the `mu-engine` package, from the top down.
+It is not a "Getting Started", but rather a more in-depth exploration of the individual pieces
+of the engine the problems they solve.
+
+Foremost, 
 
 ## Core
 
