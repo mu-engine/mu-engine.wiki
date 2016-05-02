@@ -1,7 +1,7 @@
 ## Table of Contents
 
-1. **Introduction**
-2. **Core**
+1. **[Introduction](#introduction)**
+2. **[Core](#core)**
   * [Runtime](#runtime) - Maintain state and act as a multiplexer for events
   * IO - Implement a Monad for impure procedures
   * Engine - Define a structure for game data and the building blocks for manipulating it
@@ -21,7 +21,9 @@
 
 This document seeks to highlight the features of the `mu-engine` package, from the top down.
 
-## Runtime
+## Core
+
+### Runtime
 
 ```typescript
 import { Runtime, IO, Engine, Interval } from "mu";
